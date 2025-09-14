@@ -1,0 +1,37 @@
+nav {
+   background-color: orange;
+}
+
+
+
+
+.banner-section-bg-container{
+    height: 100vh;
+    background-image: url("https://images.pexels.com/photos/574111/pexels-photo-574111.jpeg");
+    background-size: cover;
+    
+}
+
+.banner-heading{
+    color: white;
+    font-family: "Roboto";
+    font-size:45px;
+    font-weight:300;
+}
+
+.banner-caption{
+    color: #f5f7fa;
+     font-family: "Roboto";
+    font-size:24px;
+    font-weight:300;
+
+}
+
+.custom-btn{
+    width: 130px;
+    height: 45px;
+    color: white;
+    background-color: #d0b200;
+    border-radius:8px;
+    margin-right:10px;
+}
